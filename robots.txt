@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eli-als.github.io/fe-t3-ghpages/sitemap.xml
